@@ -1,0 +1,257 @@
+/* СТИЛИ СТРАНИЦЫ ПОВЕДЕНИЯ */
+
+
+/* ОСНОВНОЕ СОДЕРЖИМОЕ */
+
+.page-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+
+/* ССЫЛКА НА ГЛАВНУЮ */
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 16px;
+
+    background-color: #5b4030;
+    border: 2px solid #5b4030;
+    color: white;
+
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    background-color: white;
+    color: #5b4030;
+}
+
+
+/* ЗАГОЛОВОК СТРАНИЦЫ */
+
+.page-title {
+    margin: 20px 0 30px;
+    color: #5b4030;
+    font-size: 32px;
+    text-align: center;
+}
+
+
+/* ВСТУПИТЕЛЬНЫЙ ТЕКСТ */
+
+.intro {
+    margin: 20px auto;
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+/* ЗАГОЛОВОК РАЗДЕЛА */
+
+.section-title {
+    margin: 50px 0 30px;
+    color: #5b4030;
+    font-size: 28px;
+    text-align: center;
+}
+
+
+/* КАРТОЧКИ ПОВЕДЕНИЯ */
+
+.behavior-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    margin: 30px 0;
+    padding: 20px;
+
+    background-color: white;
+    border: 2px solid #bd9565;
+}
+
+
+/* ФОТОГРАФИИ */
+
+.behavior-card img {
+    width: 300px;
+    height: 230px;
+    object-fit: cover;
+
+    border: 5px solid #ead8c2;
+}
+
+
+/* ТЕКСТ В КАРТОЧКАХ */
+
+.behavior-text {
+    flex: 1;
+}
+
+.behavior-text h2 {
+    margin-top: 0;
+    color: #5b4030;
+    font-size: 25px;
+}
+
+.behavior-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+/* ЗАКЛЮЧИТЕЛЬНЫЙ БЛОК */
+
+.bottom-info {
+    margin: 50px 0 30px;
+    padding: 25px;
+
+    background-color: #f4eee6;
+    border: 2px solid #bd9565;
+}
+
+.bottom-info h2 {
+    margin-top: 0;
+    color: #5b4030;
+    text-align: center;
+}
+
+.bottom-info p {
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+/* ССЫЛКА ВНИЗУ СТРАНИЦЫ */
+
+.bottom-link {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.bottom-link a {
+    display: inline-block;
+    padding: 10px 16px;
+
+    background-color: #5b4030;
+    border: 2px solid #5b4030;
+    color: white;
+
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.bottom-link a:hover {
+    background-color: white;
+    color: #5b4030;
+}
+
+
+/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
+
+@media (max-width: 700px) {
+
+    .page-content {
+        width: 95%;
+        margin: 25px auto;
+        padding: 0 5px;
+    }
+
+    .page-title {
+        font-size: 27px;
+    }
+
+    .intro {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .behavior-card {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .behavior-card img {
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .behavior-text h2 {
+        font-size: 22px;
+    }
+
+    .behavior-text p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .bottom-info {
+        padding: 15px;
+    }
+
+    .bottom-info p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+}
+/* Кнопка наверх */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 58px;
+    height: 58px;
+
+    background-color: #5b4030;
+    border: 3px solid #bd9565;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-top img {
+    width: 38px;
+    height: 38px;
+}
+
+.scroll-top:hover {
+    background-color: #80552f;
+}
+
+/* Для телефонов */
+
+@media (max-width: 700px) {
+    .scroll-top {
+        right: 18px;
+        bottom: 18px;
+        opacity: 0.5;
+        transition: 0.3s;
+    }
+    .scroll-top:hover {
+    opacity: 1;
+}
+}
