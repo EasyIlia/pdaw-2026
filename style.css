@@ -1,0 +1,271 @@
+/* ОБЩИЕ СТИЛИ ДЛЯ ВСЕХ СТРАНИЦ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f4eee6;
+    color: #5b4030;
+}
+
+/* ШАПКА САЙТА */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 5%;
+    background-color: #5b4030;
+    color: #f4eee6;
+    border-bottom: 4px solid #bd9565;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #f4eee6;
+}
+
+.logo img {
+    width: 44px;
+    height: 44px;
+    display: block;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #f4eee6;
+}
+
+/* МЕНЮ И БУРГЕР */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-check {
+    display: none;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 6px;
+    background: transparent;
+    border: 2px solid #bd9565;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #f4eee6;
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu a {
+    padding: 8px 12px;
+    color: #f4eee6;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background-color: #bd9565;
+    color: #3a261a;
+    font-weight: bold;
+}
+
+.github-link img {
+    width: 36px;
+    height: 36px;
+    display: block;
+    transition: transform 0.25s;
+}
+
+.github-link:hover img {
+    transform: scale(1.08);
+}
+
+/* КОНТЕЙНЕР СТРАНИЦЫ */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* КНОПКА */
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #5b4030;
+    border: 2px solid #5b4030;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.button:hover {
+    background-color: #ffffff;
+    color: #5b4030;
+}
+
+/* ПОДВАЛ САЙТА */
+
+.footer {
+    padding: 25px 5%;
+    background-color: #5b4030;
+    color: #f4eee6;
+    text-align: center;
+    border-top: 4px solid #bd9565;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* КНОПКА НАВЕРХ */
+
+.scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5b4030;
+    border: 3px solid #bd9565;
+    border-radius: 50%;
+    opacity: 0.65;
+    transition: opacity 0.3s, background-color 0.3s;
+    z-index: 100;
+}
+
+.scroll-top img {
+    width: 38px;
+    height: 38px;
+}
+
+.scroll-top:hover {
+    opacity: 1;
+    background-color: #80552f;
+}
+
+/* АДАПТАЦИЯ БУРГЕР-МЕНЮ */
+
+@media (max-width: 920px) {
+    .burger {
+        display: flex;
+    }
+
+    .menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background-color: #4a3325;
+        border-bottom: 4px solid #bd9565;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+    }
+
+    .menu a {
+        padding: 14px 5%;
+        border-radius: 0;
+        border-top: 1px solid rgba(189, 149, 101, 0.25);
+        font-size: 16px;
+    }
+
+    .menu-check:checked ~ .menu {
+        max-height: 400px;
+    }
+
+    .menu-check:checked ~ .burger span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-check:checked ~ .burger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-check:checked ~ .burger span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        padding: 12px 15px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .logo img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .github-link img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .scroll-top {
+        right: 18px;
+        bottom: 18px;
+        width: 50px;
+        height: 50px;
+        opacity: 0.55;
+    }
+
+    .scroll-top img {
+        width: 32px;
+        height: 32px;
+    }
+}
