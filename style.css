@@ -14,7 +14,7 @@ body {
     color: #5b4030;
 }
 
-/* ШАПКА САЙТА */
+/* ШАПКА */
 
 .header {
     position: sticky;
@@ -143,7 +143,7 @@ body {
     color: #5b4030;
 }
 
-/* ПОДВАЛ САЙТА */
+/* подвал */
 
 .footer {
     padding: 25px 5%;
